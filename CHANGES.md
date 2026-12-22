@@ -1,5 +1,11 @@
 # Changes
 
+## 1.4.1
+
+- Update hook: creates the consent log table if it is missing. On some sites
+  the table was not created when the module was installed, so consents were not
+  logged and every consent caused a database error. Run `drush updb`.
+
 ## 1.4.0
 
 - French translation: texts of the banner, categories and services (config

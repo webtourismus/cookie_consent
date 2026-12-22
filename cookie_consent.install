@@ -75,3 +75,15 @@ function cookie_consent_schema(): array {
   ];
   return $schema;
 }
+
+/**
+ * Creates the consent log table if it is missing.
+ */
+function cookie_consent_update_11001(): string {
+  $schema = \Drupal::database()->schema();
+  if ($schema->tableExists('cookie_consent_log')) {
+    return (string) t('The consent log table already exists.');
+  }
+  $schema->createTable('cookie_consent_log', cookie_consent_schema()['cookie_consent_log']);
+  return (string) t('Created the missing consent log table. Consents were not logged until now.');
+}

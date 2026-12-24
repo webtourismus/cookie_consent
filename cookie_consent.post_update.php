@@ -96,3 +96,28 @@ function cookie_consent_post_update_french_texts(): string {
   }
   return (string) t('Installed the French texts.');
 }
+
+/**
+ * Adds the Microsoft Clarity service, disabled, with its translations.
+ */
+function cookie_consent_post_update_microsoft_clarity(): string {
+  $name = 'cookie_consent.service.microsoft_clarity';
+  $path = \Drupal::service('extension.list.module')->getPath('cookie_consent') . '/config/install';
+  $storage = \Drupal::entityTypeManager()->getStorage('cookie_consent_service');
+  if ($storage->load('microsoft_clarity')) {
+    return (string) t('The Microsoft Clarity service already exists.');
+  }
+  $storage->createFromStorageRecord((new FileStorage($path))->read($name))->save();
+  $languageManager = \Drupal::languageManager();
+  if ($languageManager instanceof ConfigurableLanguageManagerInterface) {
+    foreach (['en', 'fr'] as $langcode) {
+      if ($languageManager->getLanguage($langcode)) {
+        $override = $languageManager->getLanguageConfigOverride($langcode, $name);
+        if ($override->isNew()) {
+          $override->setData((new FileStorage($path . '/language/' . $langcode))->read($name))->save();
+        }
+      }
+    }
+  }
+  return (string) t('Added the Microsoft Clarity service (disabled).');
+}

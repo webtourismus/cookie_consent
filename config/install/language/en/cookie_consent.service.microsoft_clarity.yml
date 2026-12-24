@@ -1,0 +1,16 @@
+label: 'Microsoft Clarity'
+provider: 'Microsoft Ireland Operations Limited'
+purpose: 'Analysis of website usage with heatmaps and anonymised session recordings, for example clicks and scroll depth.'
+cookies:
+  -
+    duration: '1 year'
+    description: 'Distinguishes visitors'
+  -
+    duration: '1 day'
+    description: 'Connects page views into one session'
+  -
+    duration: '1 year'
+    description: 'Recognises visitors across websites using Clarity'
+  -
+    duration: '1 year'
+    description: 'Recognises the browser across Microsoft services'

@@ -1,0 +1,28 @@
+langcode: de
+status: false
+dependencies: {  }
+id: microsoft_clarity
+label: 'Microsoft Clarity'
+weight: 0
+category: analytics
+provider: 'Microsoft Ireland Operations Limited'
+purpose: 'Analyse der Nutzung der Website mit Heatmaps und anonymisierten Sitzungsaufzeichnungen, zum Beispiel Klicks und Scrolltiefe.'
+privacy_url: 'https://privacy.microsoft.com/privacystatement'
+cookies:
+  -
+    name: '_clck'
+    duration: '1 Jahr'
+    description: 'Unterscheidet Besucher'
+  -
+    name: '_clsk'
+    duration: '1 Tag'
+    description: 'Verbindet Seitenaufrufe zu einer Sitzung'
+  -
+    name: 'CLID'
+    duration: '1 Jahr'
+    description: 'Erkennt Besucher über Websites mit Clarity hinweg'
+  -
+    name: 'MUID'
+    duration: '1 Jahr'
+    description: 'Erkennt den Browser bei Microsoft-Diensten'
+embed_hosts: {  }

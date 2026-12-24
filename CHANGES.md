@@ -1,5 +1,12 @@
 # Changes
 
+## 1.5.0
+
+- New service "Microsoft Clarity" (statistics), disabled by default. Enable
+  it on sites whose tag manager container loads Clarity, so the banner lists
+  it. A post update adds it to existing sites: run `drush updb` and
+  `drush cex`.
+
 ## 1.4.1
 
 - Update hook: creates the consent log table if it is missing. On some sites

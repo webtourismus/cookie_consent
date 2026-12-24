@@ -1,0 +1,16 @@
+label: 'Microsoft Clarity'
+provider: 'Microsoft Ireland Operations Limited'
+purpose: 'Analyse de l’utilisation du site avec des cartes de chaleur et des enregistrements de sessions anonymisés, par exemple les clics et la profondeur de défilement.'
+cookies:
+  -
+    duration: '1 an'
+    description: 'Distingue les visiteurs'
+  -
+    duration: '1 jour'
+    description: 'Relie les pages vues en une seule session'
+  -
+    duration: '1 an'
+    description: 'Reconnaît les visiteurs sur les sites utilisant Clarity'
+  -
+    duration: '1 an'
+    description: 'Reconnaît le navigateur sur les services Microsoft'

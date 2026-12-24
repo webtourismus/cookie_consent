@@ -32,8 +32,8 @@ To switch a site over:
 1. **Settings** (`/admin/config/system/cookie-consent`): set the paths of the
    privacy policy and the imprint. The banner links them and does not open on
    its own there.
-2. **Services** tab: enable the services used on this website (Meta Pixel is
-   disabled by default), add others, e.g. a booking widget.
+2. **Services** tab: enable the services used on this website (Meta Pixel and
+   Microsoft Clarity are disabled by default), add others, e.g. a booking widget.
 3. **Theme**: the "Cookies" link in the footer opens the settings with
    `data-cc="show-preferencesModal"`. It also works on pages where the banner
    does not open on its own (privacy policy, imprint, pages without GTM):
